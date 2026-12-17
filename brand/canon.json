@@ -1,0 +1,184 @@
+{
+  "$comment": "machinespeed brand tokens for machines. The values come from brand/tokens.css and brand/deck.css, which are measured from the partner deck (canon/decks/partner.html). If this file and tokens.css differ, tokens.css is right: correct this file. The guide for people is brand/BRAND.md and decks/brand.pdf. Facts and copy are in canon/FACTS.md.",
+  "version": "2.0.0",
+  "updated": "2026-12-08",
+  "canon": "canon/decks/partner.html",
+
+  "name": {
+    "text": "machinespeed",
+    "rule": "One word, lowercase, upright, one weight. The same in a headline, in a sentence and in the logo.",
+    "phrase": "at machine speed",
+    "phraseRule": "Two words, only as a phrase in running text: 'Let us run your business at machine speed.' It is not the name.",
+    "never": ["machine + italic speed", "two weights in the name", "MachineSpeed", "Machine Speed", "MACHINESPEED"]
+  },
+
+  "logo": {
+    "files": {
+      "lockup": "brand/logo/machinespeed-lockup.svg",
+      "lockupLight": "brand/logo/machinespeed-lockup-light.svg",
+      "mark": "brand/logo/machinespeed-mark.svg",
+      "wordmark": "brand/logo/machinespeed-wordmark.svg"
+    },
+    "use": {
+      "lockup": "Default, on the dark ground.",
+      "lockupLight": "On a light ground. The word is #090909.",
+      "mark": "The three stripes alone: square spaces, favicon, avatar, the close slide.",
+      "wordmark": "The word alone, where the stripes are already near."
+    },
+    "raster": {
+      "lockup2400": "brand/logo/machinespeed-lockup-2400.png",
+      "lockup800": "brand/logo/machinespeed-lockup-800.png",
+      "lockupLight2400": "brand/logo/machinespeed-lockup-light-2400.png",
+      "mark1024": "brand/logo/machinespeed-mark-1024.png",
+      "note": "The lockup and mark PNGs are transparent. The light PNG has the #F1F1EF ground and one stripe width of clear space."
+    },
+    "geometry": {
+      "lockupViewBox": [1650, 199],
+      "markViewBox": [224, 156],
+      "stripes": 3,
+      "stripeHeight": 156,
+      "stripeHeightRule": "The ascender height of the word.",
+      "stripeWidth": 40.5,
+      "stripePitch": 72.5,
+      "shearDeg": 14.2,
+      "baseline": 155,
+      "xHeight": 111,
+      "wordInkStart": 254,
+      "wordInkEnd": 1648,
+      "wordFont": "Inter Display ExtraBold",
+      "wordEm": 215.3,
+      "wordTracking": "-0.037em",
+      "wordColour": { "onDark": "#F1F1EF", "onLight": "#090909" }
+    },
+    "clearSpace": "One stripe width on each side (40.5 of 1650, about 2.5% of the lockup width).",
+    "minWidthPx": { "lockup": 90, "mark": 16 },
+    "onSlide": { "top": "48.7pt", "right": "54pt", "width": "102.3pt", "height": "12.34pt", "drawnBy": "brand/deck.css" },
+    "source": "brand/logo/src/make_logo.py writes the SVGs. brand/logo/src/render.sh writes every PNG.",
+    "never": ["redraw", "retype in a font", "stretch", "recolour", "add a glow or a shadow", "add an endorsement line"]
+  },
+
+  "chrome": {
+    "token": "--chrome",
+    "css": "linear-gradient(180deg,#DDE0E7 0%,#C0C2CE 10%,#B2B2BC 26%,#B2AAA8 41%,#B1A79E 49%,#B9AFAD 57%,#C5C3C6 72%,#B5B5BF 80%,#9FA4B7 88%,#7E859A 100%)",
+    "direction": "Top to foot of a stripe.",
+    "stops": [
+      { "at": 0, "hex": "#DDE0E7" },
+      { "at": 10, "hex": "#C0C2CE" },
+      { "at": 26, "hex": "#B2B2BC" },
+      { "at": 41, "hex": "#B2AAA8" },
+      { "at": 49, "hex": "#B1A79E" },
+      { "at": 57, "hex": "#B9AFAD" },
+      { "at": 72, "hex": "#C5C3C6" },
+      { "at": 80, "hex": "#B5B5BF" },
+      { "at": 88, "hex": "#9FA4B7" },
+      { "at": 100, "hex": "#7E859A" }
+    ],
+    "allowed": ["the three stripes", "line icons"],
+    "never": ["text", "card fills", "borders", "backgrounds"]
+  },
+
+  "colour": {
+    "rule": "No accent colour. Near-black ground, one card grey, off-white and greys for text. Colour appears only inside product screens.",
+    "accent": null,
+    "tokens": {
+      "ground": { "hex": "#090909", "job": "The page." },
+      "card": { "hex": "#131416", "job": "Every card and panel." },
+      "inset": { "hex": "#0A0A0A", "job": "Product-screen panels." },
+      "line": { "hex": "#2A2C30", "job": "Hairlines, footer rule, outlined cards." },
+      "fg": { "hex": "#F1F1EF", "job": "Headline first half, card titles, bold." },
+      "soft": { "hex": "#A3A6AA", "job": "Headline second half." },
+      "body": { "hex": "#8F8F8F", "job": "The lede." },
+      "mute": { "hex": "#8A8A8A", "job": "Card body, notes." },
+      "dim": { "hex": "#808080", "job": "Small card body." },
+      "label": { "hex": "#6B6F73", "job": "Mono labels, the page tag." },
+      "label-hi": { "hex": "#979DB1", "job": "Mono label inside a card." },
+      "dot": { "hex": "#B6B9C6", "job": "Bullets, pill dots." }
+    },
+    "never": ["green accent", "amber badges", "a brand colour", "gradients on text", "a second gradient"]
+  },
+
+  "font": {
+    "sans": "Inter,\"Helvetica Neue\",Helvetica,Arial,sans-serif",
+    "display": "\"Inter Display\",Inter,\"Helvetica Neue\",Helvetica,Arial,sans-serif",
+    "mono": "\"JetBrains Mono\",ui-monospace,Menlo,monospace",
+    "files": "brand/fonts/",
+    "rule": "Inter for words, Inter Display for 24pt and more, JetBrains Mono for labels. Headlines are regular weight. Bold is 700 and only inside a sentence, a table or a stat."
+  },
+
+  "type": {
+    "unit": "pt, on a slide of 960 by 540pt",
+    "minimum": "9pt for any text you write, except inside a figure. The page tag and the pill are 8pt mono and deck.css draws them.",
+    "scale": {
+      "label": { "font": "mono", "weight": 400, "size": 10, "line": 14, "tracking": "0.2em", "case": "upper", "colour": "label" },
+      "headline": { "font": "display", "weight": 400, "size": 28, "line": 32, "tracking": "-0.0215em", "colour": "fg", "secondHalf": "soft", "lines": "1-2" },
+      "lede": { "font": "sans", "weight": 400, "size": 13, "line": 20.3, "tracking": "-0.0012em", "colour": "body", "bold": "fg", "lines": "0-3" },
+      "cardTitle": { "font": "sans", "weight": 400, "size": 15, "line": 20, "tracking": "-0.016em", "colour": "fg", "range": "14-16" },
+      "cardBody": { "font": "sans", "weight": 400, "size": 11, "line": 17.2, "colour": "dim", "range": "10.5-11.5" },
+      "footer": { "font": "sans", "weight": 400, "size": 12, "line": 16, "colour": "mute", "bold": "fg" },
+      "stat": { "font": "display", "weight": 700, "size": 28, "line": 32, "tracking": "-0.024em", "colour": "fg" },
+      "statCaption": { "font": "mono", "weight": 400, "size": 9, "line": 12.45, "colour": "mute" },
+      "pageTag": { "font": "mono", "weight": 400, "size": 8, "line": 12, "tracking": "0.1em", "colour": "label" },
+      "coverTagline": { "font": "display", "weight": 400, "size": 24, "line": 28.8, "tracking": "0.007em", "colour": "mute" },
+      "coverSub": { "font": "sans", "weight": 400, "size": 15, "line": 22.5, "tracking": "-0.011em", "colour": "#74777C" },
+      "closeHeadline": { "font": "display", "weight": 400, "size": 42, "line": 47.9, "tracking": "-0.03em", "colour": "fg" }
+    }
+  },
+
+  "slide": {
+    "size": [960, 540],
+    "unit": "pt",
+    "padding": { "top": 44.1, "side": 54, "bottom": 75.7 },
+    "contentWidth": 852,
+    "labelBaseline": 54.6,
+    "headline": { "top": 76.4, "firstBaseline": 101.9, "minHeight": 64, "maxWidth": 760 },
+    "lede": { "gapAbove": 8.1, "maxWidth": 600 },
+    "block": { "gapUnderLede": 19.4, "gapUnderHeadline": 29.5, "topWithThreeLineLede": 228.8, "end": 464.3 },
+    "footerRule": { "top": 483.8, "weight": 0.74, "colour": "line" },
+    "footer": { "top": 493.5, "maxWidth": 650 },
+    "pageTag": "Right, under the footer rule. Text: <deck tag> | <page number, two digits>.",
+    "order": ["label", "headline", "lede", "one block", "footer"],
+    "ground": "brand/imagery/slide-ground-2400.jpg",
+    "cover": "brand/imagery/refraction-burst-3840.jpg",
+    "close": "brand/imagery/refraction-close-3840.jpg"
+  },
+
+  "card": {
+    "fill": "card",
+    "radius": 4.3,
+    "padding": [21, 16, 4, 21.6],
+    "border": "None. The one outlined card is .card.line: 0.74pt, colour line.",
+    "shadow": "None.",
+    "gridGap": 12.9,
+    "perSlide": "3-6",
+    "iconBox": 20
+  },
+
+  "icons": {
+    "dir": "brand/icons/",
+    "format": "PNG, 132 by 132 px, transparent, one chrome line.",
+    "add": "python3 tools/icon.py <phosphor-name>[:<file-name>]",
+    "partners": "brand/icons/partners/ holds the logos of the models, clouds and data platforms."
+  },
+
+  "imagery": {
+    "files": ["brand/imagery/refraction-burst-3840.jpg", "brand/imagery/refraction-close-3840.jpg", "brand/imagery/slide-ground-2400.jpg"],
+    "team": "brand/imagery/team/ : real photos, greyscale, in a circle.",
+    "never": ["stock photos", "stock people", "emoji"]
+  },
+
+  "assets": {
+    "favicon": ["brand/favicon/favicon-16.png", "brand/favicon/favicon-32.png", "brand/favicon/favicon-48.png", "brand/favicon/apple-touch-180.png", "brand/favicon/android-192.png", "brand/favicon/android-512.png"],
+    "faviconRule": "The three stripes, centred on #090909, 56% of the height (64% at 16px).",
+    "avatar": "brand/social/avatar-800.png",
+    "avatarRule": "The three stripes on #090909, 40% of the height: safe for a circle crop.",
+    "xBanner": "brand/social/x-banner-1500x500.png",
+    "linkedinBanner": "brand/linkedin/linkedin-banner-1584x396.png",
+    "bannerRule": "The cover look: the burst at right, the lockup at left, the tagline 'Your company on autopilot.' No other text."
+  },
+
+  "voice": {
+    "source": "canon/FACTS.md, 'What we say'. Keep Matt's words.",
+    "rules": ["Answer first.", "Plain words.", "One point per slide.", "Numbers carry their source in the footer, in one short line."],
+    "never": ["hedges and caveats Matt did not write", "badges other than .pill", "emoji"]
+  }
+}

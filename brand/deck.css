@@ -1,0 +1,231 @@
+/*
+  machinespeed deck template. Every size, colour and position here is measured from the
+  canonical partner deck (Dec 2026, 960 x 540 pt). Units are pt so they match that file.
+
+  A slide is <section class="slide">. The logo, the footer rule and the page tag are drawn
+  by this file; a slide only holds its own content. See TEMPLATE.md for the parts.
+*/
+@import url(tokens.css);
+@page{size:960pt 540pt;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#050505}
+body{font-family:var(--sans);color:var(--fg);-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;
+  counter-reset:slide;--tag:"machinespeed"}
+img{display:block}
+@media screen{body{padding:18pt 0}.slide{margin:0 auto 18pt}}
+
+/* ── frame ───────────────────────────────────────────────── */
+.slide{position:relative;width:960pt;height:540pt;overflow:hidden;padding:44.1pt 54pt 75.7pt;
+  display:flex;flex-direction:column;counter-increment:slide;break-after:page;
+  background:var(--ground) url(imagery/slide-ground-2400.jpg) center/100% 100% no-repeat}
+.slide::before{content:"";position:absolute;top:48.7pt;right:54pt;width:102.3pt;height:12.34pt;
+  background:url(logo/machinespeed-lockup.svg) center/contain no-repeat}
+.slide::after{content:var(--tag) " | " counter(slide,decimal-leading-zero);position:absolute;left:54pt;right:54pt;top:483.8pt;
+  border-top:.74pt solid var(--line);padding-top:11.4pt;text-align:right;
+  font:8pt/12pt var(--mono);letter-spacing:.1em;color:var(--label)}
+footer{position:absolute;left:54pt;top:493.5pt;max-width:650pt;font:12pt/16pt var(--sans);color:var(--mute)}
+footer b{color:var(--fg);font-weight:700}
+footer.fine{top:495.4pt;font-size:8pt;line-height:9.6pt}
+footer.small{top:492.1pt;font-size:10.5pt;letter-spacing:-.003em}
+
+/* ── header ──────────────────────────────────────────────── */
+.lab{font:10pt/14pt var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--label)}
+.lab.hi{color:var(--label-hi)} .lab.dot{color:var(--dot)}
+h2{font:400 28pt/32pt var(--display);letter-spacing:-.0215em;color:var(--fg);margin-top:18.3pt;min-height:64pt}
+h2 span{color:var(--soft)}
+h2,h1{max-width:760pt} .lede{max-width:600pt}
+h2.s26{font-size:26pt;line-height:29.6pt;letter-spacing:-.0165em}
+h2.s30{font-size:30pt;line-height:34pt;min-height:65pt}
+.slide > h2:first-child{margin-top:32.3pt} .slide > h2.s30:first-child{margin-top:31.6pt}
+.lede{font:13pt/20.3pt var(--sans);letter-spacing:-.0012em;color:var(--body);margin-top:8.1pt}
+.lede b,.lede strong{color:var(--fg);font-weight:700}
+.slide > .lede + *{margin-top:19.4pt}
+.slide > h2 + :not(.lede){margin-top:29.5pt}
+.fill{flex:1;min-height:0}
+
+/* ── grids and cards ─────────────────────────────────────── */
+.grid{display:grid;gap:12.9pt;grid-auto-rows:1fr;flex:1;min-height:0}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))} .c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.c4{grid-template-columns:repeat(4,minmax(0,1fr))} .c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.card{background:var(--card);border-radius:4.3pt;padding:var(--pt,21pt) 16pt 4pt 21.6pt;min-width:0;min-height:0}
+.card.line{border:.74pt solid var(--line)}
+/* icons are 132 px squares drawn at the canon scale; the negative margin makes each one a 20pt box */
+.ico{width:31.68pt;height:31.68pt;margin:-5.84pt;flex:none}
+.top{display:flex;align-items:center;gap:8pt;height:20pt}
+.k{font:10pt/14pt var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--label-hi)}
+.k.dim{color:var(--label)}
+.n{font:9pt/12pt var(--mono);letter-spacing:.2em;color:var(--label);margin-left:2pt;position:relative;top:1.4pt}
+h3{font:400 15pt/20pt var(--sans);letter-spacing:var(--ls,-.016em);color:var(--fg);margin-top:var(--gt,13pt)}
+.card p{font:11pt/17.2pt var(--sans);color:var(--dim);margin-top:var(--gb,8pt)}
+.card p b{color:var(--fg);font-weight:700}
+.t14 h3{font-size:14pt;letter-spacing:var(--ls,-.02em)} .t16 h3{font-size:16pt;letter-spacing:var(--ls,-.026em)}
+/* compact: six short cards with a mono key beside the icon (the "problem" slide) */
+.compact{--pt:10pt;--gt:1.9pt;--gb:2.3pt}
+.compact .top{height:18.7pt} .compact .k{position:relative;top:-.5pt}
+.compact .card p{font-size:10.5pt;line-height:14.45pt;letter-spacing:-.003em}
+.compact h3{font-size:14pt;letter-spacing:-.011em}
+
+
+/* lists */
+ul{list-style:none}
+ul.dots li{position:relative;padding-left:18.7pt;font:12.5pt/17.2pt var(--sans);color:#9A9DA2}
+ul.dots li+li{margin-top:10.2pt}
+ul.dots li::before{content:"";position:absolute;left:1.4pt;top:6.2pt;width:4.7pt;height:4.7pt;border-radius:50%;background:var(--dot)}
+ul.dots b{color:var(--fg);font-weight:700}
+.card h3 + ul.dots{margin-top:17.5pt}
+ul.dots.plain li{color:#F4F4F4;line-height:16.75pt;padding-left:20.1pt} ul.dots.plain li+li{margin-top:11.65pt}
+ul.dash li{position:relative;padding-left:12.3pt;font:10.5pt/14.1pt var(--sans);color:var(--mute)}
+ul.dash li+li{margin-top:4.1pt}
+ul.dash li::before{content:"–";position:absolute;left:0;top:-1.5pt;color:var(--dot)}
+
+/* pill and status */
+.pill{display:inline-flex;align-items:center;gap:5pt;height:17.3pt;padding:0 5.2pt 0 6.1pt;border:.74pt solid #5A5C66;border-radius:9pt;
+  background:#121212;font:8pt/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dot);white-space:nowrap}
+.pill.status{height:18.7pt;width:104.4pt;border-color:#333;color:#B5B5B5;padding:0 8.7pt;letter-spacing:.12em}
+.pill.status::before{content:"";width:5pt;height:5pt;border-radius:50%;background:var(--dot)}
+
+/* stat */
+.stat{font:700 28pt/32pt var(--display);letter-spacing:-.024em;color:var(--fg)}
+.stat span{color:var(--soft)}
+.card .cap,.cap{font:9pt/12.45pt var(--mono);letter-spacing:0;color:var(--mute);margin-top:4.8pt}
+
+/* table inside a card */
+table{width:100%;border-collapse:collapse}
+th{font:400 10pt/14pt var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--label);text-align:left}
+td{font:12.5pt/18.7pt var(--sans);color:var(--mute);vertical-align:baseline;border-top:.74pt solid #1E1E1E}
+tr:nth-child(2) td{border-top:0}
+td.b,td:first-child{color:var(--fg);font-weight:700} td.hi{color:#FFF;font-weight:700}
+table.kv td{font-size:11pt;line-height:26.6pt;color:var(--fg);font-weight:400;border-top:.74pt solid #1E1E1E}
+table.kv tr:first-child td{border-top:0}
+table.kv td:first-child{color:var(--soft);font-weight:700;width:79.3pt}
+table.kv td+td{position:relative;top:1pt}
+
+/* two columns */
+.cols{display:grid;gap:28.8pt;flex:1;min-height:0}
+.rule-l{position:relative;padding-left:22.3pt}
+.rule-l::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1.4pt;
+  background:linear-gradient(180deg,rgba(120,124,135,0),rgba(150,154,165,.75) 50%,rgba(120,124,135,0))}
+.say{font:14pt/19.3pt var(--sans);color:var(--mute)} .say b{color:#F4F4F4;font-weight:700}
+figure img{width:100%}
+
+/* layer rows (stack) */
+.layer{display:grid;grid-template-columns:97.2pt 1fr;align-items:center;background:var(--card);border-radius:4.3pt;padding:0 28.8pt;height:70.2pt}
+.layer h3{margin:0;font-size:16pt;line-height:20pt;letter-spacing:-.026em}
+.layer .lab{position:relative;top:-1.7pt}
+.layer p{font:12pt/16pt var(--sans);color:var(--mute);margin-top:7.7pt}
+
+/* logo tiles */
+.tile{display:flex;align-items:center;gap:11.5pt;height:54.7pt;padding:0 18pt;background:var(--card);border-radius:4.3pt;
+  font:14pt/16.8pt var(--sans);letter-spacing:-.017em;color:var(--fg);white-space:nowrap}
+.tile img{width:21.6pt;height:21.6pt;object-fit:contain}
+
+/* team */
+.person{display:flex;align-items:center;gap:15.8pt;background:var(--card);border-radius:4.3pt;padding:0 20.2pt}
+.person img{width:57.6pt;height:57.6pt;border-radius:50%;border:.74pt solid #3A3A3A;object-fit:cover;filter:grayscale(1)}
+.person b{display:block;font:400 17pt/21pt var(--sans);letter-spacing:-.022em;color:var(--fg)}
+.person i{display:block;font:normal 12.5pt/17pt var(--sans);color:#F4F4F4;margin-top:2.6pt}
+.person small{display:block;font:10.5pt/14pt var(--sans);color:#7A7A7A;margin-top:5.6pt}
+
+/* ── cover and close ─────────────────────────────────────── */
+.slide.cover,.slide.close{background-image:url(imagery/refraction-burst-3840.jpg);padding-top:164.7pt}
+.slide.close{background-image:url(imagery/refraction-close-3840.jpg);padding-top:111.6pt}
+.slide.cover::before,.slide.close::before{display:none}
+.cover .lab{font-size:11pt;line-height:15.4pt}
+.cover .logo{width:396.4pt;height:47.8pt;margin-top:28.4pt}
+.cover .tagline{font:400 24pt/28.8pt var(--display);letter-spacing:.007em;color:var(--mute);margin-top:48.6pt}
+.cover .sub{font:15pt/22.5pt var(--sans);letter-spacing:-.011em;color:#74777C;margin-top:19.5pt}
+/* a cover with the logo and one statement only: class="slide cover statement" */
+.cover.statement{padding-top:184pt}
+.cover.statement .logo{margin-top:0}
+.cover.statement .tagline{color:var(--fg);letter-spacing:-.012em;margin-top:44pt}
+.cover.statement .tagline span{color:var(--soft)}
+.close .mark{width:43.7pt;height:30.2pt}
+.close .lab{margin-top:23.2pt}
+h1{font:400 42pt/47.9pt var(--display);letter-spacing:-.03em;color:var(--fg);margin-top:12pt}
+.contact{margin-top:44.9pt;font:16pt/24pt var(--sans);color:var(--mute)}
+.contact b{display:block;color:var(--fg);font-weight:700}
+.contact code{display:block;font:14pt/21pt var(--mono);color:var(--fg)}
+
+/* ── parts used by single canon slides (reuse them freely) ── */
+/* statements with footnote marks, in a side column */
+.shift p{font:10.5pt/13.8pt var(--sans);letter-spacing:-.003em;color:var(--mute);padding:7.2pt 0;border-top:.74pt solid var(--line)}
+.shift .lab{margin-bottom:5.6pt} .shift .lab + p{border-top:0}
+.shift b{color:var(--fg);font-weight:700}
+.shift sup{font:5.2pt/1 var(--mono);color:var(--dot);vertical-align:2.8pt}
+
+/* card with a mono subtitle, a one-line "what", then named features */
+.feat h3 + .lab{margin-top:3pt;color:var(--label)}
+.feat .what{font-size:11pt;line-height:15.2pt;margin-top:6.6pt;height:30.4pt;border-bottom:.74pt solid #222}
+.feat dl{margin-top:6pt}
+.feat dt{font:700 12pt/16pt var(--sans);color:var(--fg)}
+.feat dd{font:10.5pt/14pt var(--sans);letter-spacing:-.003em;color:var(--mute);margin:1.9pt 0 2.65pt}
+
+/* logo wall */
+.tiles .lab{margin:0 0 6pt} .tiles .grid + .lab{margin-top:3.7pt}
+.tiles .grid{flex:none;gap:13pt;grid-auto-rows:auto}
+.tiles{margin-top:20.3pt !important}
+
+/* board summary */
+.board{display:grid;grid-template-columns:504pt 1fr;gap:12.8pt 13pt;grid-template-rows:1fr 43.6pt;flex:1}
+.board .card{padding:15.9pt 25.3pt 0}
+.board .kpi table{margin-top:6.2pt}
+.board .kpi th{padding-bottom:5.6pt;border-bottom:.74pt solid #1E1E1E}
+.board .kpi tr:nth-child(2) td{padding-top:4.3pt}
+.board .kpi td:nth-child(2),.board .kpi th:nth-child(2){width:90pt}
+.board .kpi td:nth-child(3),.board .kpi th:nth-child(3){width:90pt}
+.board .kpi td:first-child{width:208.8pt}
+.board .reads{padding:15.9pt 21.7pt 0}
+.board .reads table{margin-top:7.6pt}
+.board .means{grid-column:1/-1;display:flex;align-items:center;gap:36pt;padding:0 25.3pt}
+.board .means .lab{width:126pt}
+.board .means p{font-size:12.5pt;margin:0;color:var(--mute)} .board .means b{color:#F4F4F4}
+
+/* numbered step cards */
+.steps .card{padding-left:20.1pt}
+.steps .card p{font-size:11.5pt;line-height:16.55pt;color:var(--mute)}
+.steps .card p.lead{font-size:11pt;line-height:15.8pt;color:#F4F4F4}
+.steps .card p.lead + ul{margin-top:10.7pt;position:relative}
+.steps .card p.lead + ul::before{content:"";position:absolute;left:0;right:16pt;top:-6.6pt;border-top:.74pt solid #262626}
+.steps ul.dash li+li{margin-top:4.2pt}
+
+/* who-does-what matrix: a label column, then one column per step */
+.matrix{display:grid;grid-template-columns:97.1pt repeat(5,140.2pt);gap:8.6pt 10.8pt;grid-template-rows:auto 75.6pt 107.7pt;margin-top:15.4pt !important;align-items:center}
+.matrix .hd{font:14pt/20pt var(--sans);letter-spacing:-.017em;color:#F4F4F4;padding:0 1.5pt;margin-bottom:-.9pt}
+.matrix .hd .lab{display:block;margin-bottom:5.7pt}
+.matrix .card{height:100%;display:flex;align-items:center;padding:4pt 8pt 0 13pt;font:11pt/15.2pt var(--sans);color:var(--mute)}
+.matrix > .lab{position:relative;top:-2pt}
+.matrix .card.line{color:#F4F4F4}
+
+/* three text columns with a ruled heading */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:32.4pt;margin-top:19.5pt !important}
+.three .lab{font-size:9pt;line-height:12pt;display:flex;align-items:center;gap:8pt;margin-bottom:14.5pt}
+.three .lab::after{content:"";flex:1;border-top:.74pt solid var(--line)}
+.three li{position:relative;padding-left:17pt;font:11pt/15.85pt var(--sans);color:var(--soft)}
+.three li+li{margin-top:9pt}
+.three b{color:#F4F4F4;font-weight:700}
+.three ul li::before{content:"•";position:absolute;left:0;top:-1.4pt;font-size:9pt;color:#F4F4F4}
+.three ol{list-style:none;counter-reset:n}
+.three ol li{counter-increment:n} .three ol li::before{content:counter(n) ".";position:absolute;left:0;color:#F4F4F4;font-weight:700}
+
+/* stat cards and a results panel */
+.stats .card{height:87.9pt;padding:11.9pt 21.6pt 0}
+.results{margin-top:14.3pt;flex:1;padding:13.9pt 25.3pt 0}
+.results .row{display:grid;grid-template-columns:104.4pt 1fr 104.4pt;align-items:start;padding:7.2pt 0 3.1pt;border-top:.74pt solid #1E1E1E}
+.results .lab + .row{margin-top:8.1pt}
+.results h3{margin:-1.8pt 0 0;font-size:14pt;letter-spacing:-.003em}
+.results p{font-size:10.5pt;line-height:13.2pt;letter-spacing:-.004em;margin:0;color:var(--mute)} .results p b{color:#F4F4F4}
+.results .pill{margin-top:.8pt}
+.pill.status::before{background:var(--d,var(--dot))}
+
+/* key + pill on the icon row */
+.keyed .top .pill{margin-left:auto;margin-top:-2.8pt}
+.keyed .card{padding-right:18.4pt}
+.keyed .card p{line-height:15.9pt}
+
+
+/* ── .fixed: a slide whose lines break only where the source has <br> ──
+   The canon partner slides use it, so they match Matt's deck line for line.
+   New slides do not need it: text wraps on its own inside the same boxes. */
+.fixed h2,.fixed h1,.fixed .lede{max-width:none}
+.fixed .card{padding-right:4pt}
+.fixed .card p,.fixed li,.fixed td,.fixed .shift p,.fixed .matrix .card,.fixed .results p,.fixed .lede,.fixed h2{white-space:nowrap}

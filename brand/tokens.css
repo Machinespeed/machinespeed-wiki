@@ -1,0 +1,38 @@
+/*
+  machinespeed design tokens. Measured from the canonical partner deck (Dec 2026).
+  deck.css and site.css both import this file. Change a value here, not there.
+*/
+@font-face{font-family:Inter;src:url(fonts/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+/* headlines of 24pt and more use the display cut, as the canon deck does (Inter at optical size 24-32) */
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/JetBrainsMono-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/JetBrainsMono-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  /* ground and surfaces */
+  --ground:#090909;      /* page */
+  --card:#131416;        /* every card and panel */
+  --inset:#0A0A0A;       /* product-screen panels */
+  --line:#2A2C30;        /* hairlines, footer rule, outlined cards */
+
+  /* text: five greys, no colour */
+  --fg:#F1F1EF;          /* headline first half, card titles, bold */
+  --soft:#A3A6AA;        /* headline second half */
+  --body:#8F8F8F;        /* lede */
+  --mute:#8A8A8A;        /* card body, notes */
+  --dim:#808080;         /* small card body */
+  --label:#6B6F73;       /* mono labels, footer tag */
+  --label-hi:#979DB1;    /* mono label inside a card */
+  --dot:#B6B9C6;         /* bullets, pill dots */
+
+  /* the chrome of the three stripes; icons use the same metal */
+  --chrome:linear-gradient(180deg,#DDE0E7 0%,#C0C2CE 10%,#B2B2BC 26%,#B2AAA8 41%,#B1A79E 49%,#B9AFAD 57%,#C5C3C6 72%,#B5B5BF 80%,#9FA4B7 88%,#7E859A 100%);
+
+  --sans:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --display:"Inter Display",Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}

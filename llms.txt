@@ -1,0 +1,45 @@
+# Machinespeed
+
+> Machinespeed builds AI workforces that run on infrastructure companies already own: agent fleets on the models, data and compute a company already pays for, proven by a forward-deployed team against a baseline the company keeps.
+
+## Start
+
+- [README](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/README.md): What Machinespeed is and how this wiki is organized.
+
+## Canon
+
+- [Canon index](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/canon/README.md): Map of canonical public facts.
+- [Positioning](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/canon/positioning.md): What Machinespeed is, who it serves, and why.
+- [Messaging](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/canon/messaging.md): Elevator pitch, canon lines, offer steps and pricing shape.
+- [Facts](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/canon/facts.md): Public-safe facts, contact, security posture and caveated proof.
+- [Voice](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/canon/voice.md): Tone and style rules.
+
+## FAQ
+
+- [FAQ index](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/faq/README.md): Audiences covered.
+- [Executives](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/faq/executives.md): Lock-in, ownership, pricing shape and how to start.
+- [IT and security](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/faq/it-and-security.md): Data location, sandboxes, approvals, keys and certification status.
+
+## Deploy
+
+- [Machinespeed Deploy](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/deploy/README.md): Stack layers, deployment phases, workflow steps and security posture.
+
+## Insights
+
+- [Insights index](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/insights/README.md): Published essays.
+- [Why We Need AI Horsepower](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/insights/posts/why-we-need-ai-horsepower.md): A new unit of work for measuring what AI delivers.
+
+## Directory
+
+- [Directory](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/directory/README.md): Website, booking link and partner links.
+
+## Brand
+
+- [Brand guide](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/brand/README.md): Logo files, colour, type and usage.
+- [Full brand guide](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/brand/BRAND.md): Detailed design canon.
+- [Copy patterns](https://raw.githubusercontent.com/Machinespeed/machinespeed-wiki/main/brand/COPY-PATTERNS.md): Reusable copy patterns.
+
+## Contact
+
+- Book a 1:1: https://machinespeed.com/meet/matt-wright
+- Email: matt@machinespeed.com
