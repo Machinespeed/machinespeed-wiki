@@ -176,6 +176,14 @@ Pro forma figures always carry the word "illustrative".
 | infrastructure you own, your cloud | "customer-hosted" |
 | a license and an SLA (the retainer) | "subscription", "seats" |
 
+## 12. Deck and list rules added December 21, 2026
+
+These rules apply to Machinespeed decks and to any list, in chat, docs or slides.
+
+- On monochrome metal decks, the wordmark at the top right of each slide is the lowercase `machinespeed` logo, and the footer reads `machinespeed | confidential | XX` in lowercase. The deck keeps the monochrome metal palette with no blue tint, and each slide shows exactly one page number, in the footer, with no second page-number badge.
+- Never open a bullet, list item or slide card footer with a short label followed by a colon, such as a two or three word topic and a colon, and never open one with a short bolded fragment under about five words. Write the complete, natural sentence directly.
+- Forward deployed engineers are always called FDE or FDE contractors, and an engagement is framed as engaging an FDE contractor. Never call them FTE or full-time employees, because they are contractors.
+
 ## Worked example: one claim in four places
 
 Canon (`FACTS.md`): model routing with Levanto Sage, 51% lower agent cost, $69.57 to $34.04, 84/90 tasks against 83 on Opus only. Reviewer-judged, not production. 30 Sep 2026.
