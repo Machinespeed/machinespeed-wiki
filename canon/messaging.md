@@ -15,6 +15,7 @@ Machinespeed puts agent fleets on the repetitive finance and logistics work of m
 | Stack | A harness, an environment and a knowledge layer, running on infrastructure you own. |
 | Lock-in | Any model, any cloud, no token markup and no lock-in. |
 | Close | Let us run your business at machine speed. |
+| Frontier capability | Frontier models get more powerful, agent harnesses can do more, swarm coordination becomes more autonomous for long work sprints, and the output of work begins to be hard to differentiate from human quality. We enable businesses to plug in to all of it while staying in control, switching when you want to, budgeting what works for your company's timeline. |
 
 ## Offer steps
 
